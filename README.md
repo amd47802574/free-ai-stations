@@ -18,7 +18,7 @@
 | [桃野API](https://api.taoye11.cn/register?aff=LH8MZTVHXGC4) | `URL地址/桃野API.url` | 存活 | GPT |
 | [羊驼中转站](https://a.yt8.top/register?aff=2K8NAUKLE6M6) | `URL地址/羊驼中转站.url` | 存活 | GPT |
 | [芙卡卡の小食堂](https://api.fuka.win/sign-up?aff=hGpq) | `URL地址/芙卡卡の小食堂.url` | 存活 | GPT |
-| [贾维斯公益站](https://jarvisai.to/register?aff=W8PQY29NET5Q) | `URL地址/贾维斯公益站.url` | 存活 | GPT |
+| [贾维斯公益站](https://jarvisai.to/register?aff=W8PQY29NET5Q) | `URL地址/贾维斯公益站.url` | 阵亡 | GPT |
 | [duduplus 的 TG 群](https://t.me/+aue_CtLhT-4zMzAx) | `URL地址/duduplus的TG群.url` | 存活 | GPT |
 | [KEY RUO 的 TG 群](https://t.me/+NPzXRK5IYQ80ZjMx) | `URL地址/KEY RUO的TG群.url` | 存活 | GPT |
 

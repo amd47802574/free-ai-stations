@@ -4,23 +4,23 @@
 
 ## 站点列表
 
-| 名称 | 文件 | 状态 | 备注 |
-| --- | --- | --- | --- |
-| [Agent Router](https://agentrouter.org/register?aff=yJfO) | `URL地址/Agent Router.url` | 存活 | GPT |
-| [Agentied Free](https://free.agentied.top/?aff=NZoN) | `URL地址/Agentied Free.url` | 存活 | 国模 |
-| [EazyData API](https://eazydata.org/sign-up?aff=4gz9) | `URL地址/EazyData API.url` | 存活 | GPT |
-| [GptHelp](https://gpthelp.live/register?aff=95C9Z4U2L23Q) | `URL地址/GptHelp.url` | 存活 | GPT |
-| [LinkAI](https://token.cdn01.us/register?aff=FHUMGARXWKH3) | `URL地址/LinkAI.url` | 存活 | 国模 |
-| [OpenMinds 公益站](https://openminds.one/register?aff=9ZDNQZ9MVS99) | `URL地址/OpenMinds 公益站.url` | 存活 | GPT |
-| [Pirten 开发者计划](https://free.pirten.com/dashboard) | `URL地址/Pirten开发者计划.url` | 存活 | GPT |
-| [SuperAPI](https://superapi.buzz/sign-up?aff=XBYP) | `URL地址/SuperAPI.url` | 存活 | GPT |
-| [星驰API中转站](https://api.xingchiapi.com/register?aff=Q69SWPHLCV2P) | `URL地址/星驰API中转站.url` | 存活 | GPT |
-| [桃野API](https://api.taoye11.cn/register?aff=LH8MZTVHXGC4) | `URL地址/桃野API.url` | 存活 | GPT |
-| [羊驼中转站](https://a.yt8.top/register?aff=2K8NAUKLE6M6) | `URL地址/羊驼中转站.url` | 存活 | GPT |
-| [芙卡卡の小食堂](https://api.fuka.win/sign-up?aff=hGpq) | `URL地址/芙卡卡の小食堂.url` | 存活 | GPT |
-| [贾维斯公益站](https://jarvisai.to/register?aff=W8PQY29NET5Q) | `URL地址/贾维斯公益站.url` | 阵亡 | GPT |
-| [duduplus 的 TG 群](https://t.me/+aue_CtLhT-4zMzAx) | `URL地址/duduplus的TG群.url` | 存活 | GPT |
-| [KEY RUO 的 TG 群](https://t.me/+NPzXRK5IYQ80ZjMx) | `URL地址/KEY RUO的TG群.url` | 存活 | GPT |
+| 名称 | 文件 | 状态 | 备注 | 可用模型 |
+| --- | --- | --- | --- | --- |
+| [Agent Router](https://agentrouter.org/register?aff=yJfO) | `URL地址/Agent Router.url` | 存活 | GPT |  |
+| [Agentied Free](https://free.agentied.top/?aff=NZoN) | `URL地址/Agentied Free.url` | 存活 | 国模 |  |
+| [EazyData API](https://eazydata.org/sign-up?aff=4gz9) | `URL地址/EazyData API.url` | 存活 | GPT |  |
+| [GptHelp](https://gpthelp.live/register?aff=95C9Z4U2L23Q) | `URL地址/GptHelp.url` | 存活 | GPT |  |
+| [LinkAI](https://token.cdn01.us/register?aff=FHUMGARXWKH3) | `URL地址/LinkAI.url` | 存活 | 国模 |  |
+| [OpenMinds 公益站](https://openminds.one/register?aff=9ZDNQZ9MVS99) | `URL地址/OpenMinds 公益站.url` | 存活 | GPT |  |
+| [Pirten 开发者计划](https://free.pirten.com/dashboard) | `URL地址/Pirten开发者计划.url` | 存活 | GPT |  |
+| [SuperAPI](https://superapi.buzz/sign-up?aff=XBYP) | `URL地址/SuperAPI.url` | 存活 | GPT |  |
+| [星驰API中转站](https://api.xingchiapi.com/register?aff=Q69SWPHLCV2P) | `URL地址/星驰API中转站.url` | 存活 | GPT |  |
+| [桃野API](https://api.taoye11.cn/register?aff=LH8MZTVHXGC4) | `URL地址/桃野API.url` | 存活 | GPT |  |
+| [羊驼中转站](https://a.yt8.top/register?aff=2K8NAUKLE6M6) | `URL地址/羊驼中转站.url` | 存活 | GPT |  |
+| [芙卡卡の小食堂](https://api.fuka.win/sign-up?aff=hGpq) | `URL地址/芙卡卡の小食堂.url` | 存活 | GPT |  |
+| [贾维斯公益站](https://jarvisai.to/register?aff=W8PQY29NET5Q) | `URL地址/贾维斯公益站.url` | 阵亡 | GPT |  |
+| [duduplus 的 TG 群](https://t.me/+aue_CtLhT-4zMzAx) | `URL地址/duduplus的TG群.url` | 存活 | GPT |  |
+| [KEY RUO 的 TG 群](https://t.me/+NPzXRK5IYQ80ZjMx) | `URL地址/KEY RUO的TG群.url` | 存活 | GPT |  |
 
 ## 使用方式
 

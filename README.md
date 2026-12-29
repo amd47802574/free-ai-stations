@@ -6,19 +6,20 @@
 
 | 名称 | TG群 | 可用模型 | 状态 | 额度 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| [Agent Router](https://agentrouter.org/register?aff=yJfO) |  | deepseek-v4.1-flash |  |  |  |
-| [Agentied Free](https://free.agentied.top/?aff=NZoN) |  | 国模 |  |  |  |
+| [Agent Router](https://agentrouter.org/register?aff=yJfO) |  | deepseek |  |  |  |
+| [Agentied Free](https://free.agentied.top/?aff=NZoN) |  | deepseek |  | 注册对口令送10$ |  |
 | [EazyData API](https://eazydata.org/sign-up?aff=4gz9) |  | 全系列 | 稳定 | 注册送10$ |  |
-| [GptHelp](https://gpthelp.live/register?aff=95C9Z4U2L23Q) |  | GPT |  |  |  |
-| [LinkAI](https://token.cdn01.us/register?aff=FHUMGARXWKH3) |  | 国模 |  |  |  |
+| [GptHelp](https://gpthelp.live/register?aff=95C9Z4U2L23Q) |  | GPT |  | 注册联系管理员送60$ |  |
+| [LinkAI](https://token.cdn01.us/register?aff=FHUMGARXWKH3) |  | deepseek/glm |  | 注册送100$ |  |
 | [OpenMinds 公益站](https://openminds.one/register?aff=9ZDNQZ9MVS99) |  | GPT |  |  |  |
 | [Pirten 开发者计划](https://free.pirten.com/dashboard) |  | gpt-6.3-astra |  | 不限 | 不允许上传图片 |
 | [SuperAPI](https://superapi.buzz/sign-up?aff=XBYP) |  | GPT |  |  |  |
-| [星驰API中转站](https://api.xingchiapi.com/register?aff=Q69SWPHLCV2P) |  | gpt-6.3-astra | 站点不稳定 |  | 推荐 |
-| [桃野API](https://api.taoye11.cn/register?aff=LH8MZTVHXGC4) |  | GPT |  |  | 推荐 |
-| [羊驼中转站](https://a.yt8.top/register?aff=2K8NAUKLE6M6) |  | GPT |  |  | 推荐 |
+| [星驰API中转站](https://api.xingchiapi.com/register?aff=Q69SWPHLCV2P) |  | gpt-6.3-astra | 站点不稳定 | 每日签到300$ | 推荐 |
+| [桃野API](https://api.taoye11.cn/register?aff=LH8MZTVHXGC4) |  | GPT |  | 注册送1000$ | 推荐 |
+| [羊驼中转站](https://a.yt8.top/register?aff=2K8NAUKLE6M6) |  | GPT |  | 注册送¥5；拉人消费满2，得38余额 | 推荐 |
 | [芙卡卡の小食堂](https://api.fuka.win/sign-up?aff=hGpq) |  | 全系列 |  |  |  |
 | [贾维斯公益站](https://jarvisai.to/register?aff=W8PQY29NET5Q) |  | GPT | 下月恢复 |  |  |
+| [方舟Ai](https://arcabox.org/register?aff=L4R9TFU8LD8A) |  | GPT+Claude+Gemini |  | 注册送10，签到送20左右 |  |
 | [dudu Plus](https://duduplus.cv/register?aff=6ELR9JBZCUGB) | [TG群](https://t.me/+aue_CtLhT-4zMzAx) | gpt-6.3-astra |  |  |  |
 | [KEY RUO](https://keyruo.com/dashboard) | [TG群](https://t.me/+NPzXRK5IYQ80ZjMx) | gpt-6.3-astra |  |  |  |
 
